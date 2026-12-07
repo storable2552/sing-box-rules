@@ -1,0 +1,5 @@
+payload:
+  - PROCESS-NAME,app.rvx.android.youtube
+  - PROCESS-NAME,com.deniscerri.ytdl
+  - PROCESS-NAME,com.google.android.youtube
+  - PROCESS-NAME,org.smarttube.stable
