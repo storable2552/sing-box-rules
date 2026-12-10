@@ -24,7 +24,6 @@ payload:
   - PROCESS-NAME,com.carshering
   - PROCESS-NAME,com.citymobil
   - PROCESS-NAME,com.coolclever.app
-  - PROCESS-NAME,com.dartit.RTcabinet
   - PROCESS-NAME,com.dartit.mobileagent
   - PROCESS-NAME,com.dartit.rtcabinet
   - PROCESS-NAME,com.deliveryclub
